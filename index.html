@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Colț de idei | Papetărie & rechizite</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top">Colț de idei · Papetărie și rechizite <span>Transport gratuit la comenzi de peste 200 lei</span></div>
+  <header class="header">
+    <a class="logo" href="#"><span class="logo-icon">🖍️</span><span>COLȚ <span class="blue">DE IDEI</span><small>PAPETĂRIE & RECHIZITE</small></span></a>
+    <form class="search" id="searchForm"><input id="searchInput" placeholder="Caută caiete, pixuri, ghiozdane..." aria-label="Caută produse"><button>⌕</button></form>
+    <button class="cart-open" id="openCart">🛒 Coșul meu <b id="cartCount">0</b></button>
+  </header>
+  <nav><a href="#produse">Produse</a><a href="#categorii">Categorii</a><a href="#oferte">Oferte</a><a href="#despre">Despre noi</a></nav>
+  <main>
+    <section class="hero">
+      <div><label>IDEI MARI ÎNCEP AICI</label><h1>Tot ce-ți trebuie<br>pentru <em>idei mari.</em></h1>
+      <p>Rechizite și papetărie pentru școală, birou și momente creative.</p>
+      <a class="btn" href="#produse">Descoperă produsele <b>→</b></a>
+      <div class="checks">✓ Produse atent alese　 ✓ Prețuri prietenoase</div></div>
+      <div class="hero-art"><div class="circle"></div><div class="stationery">✏️　📒<br>🖍️　📐<br>✂️　🖊️</div><div class="sticker">CREATIVITATE<br><b>FĂRĂ LIMITE</b></div></div>
+    </section>
+    <section class="benefits"><div>🚚 <b>Livrare rapidă</b><small>La tine acasă</small></div><div>💳 <b>Plată simplă</b><small>Opțiuni flexibile</small></div><div>🎁 <b>Oferte speciale</b><small>Surprize periodic</small></div><div>💬 <b>Suntem aici</b><small>Te ajutăm cu drag</small></div></section>
+    <section id="categorii" class="section"><div class="heading"><div><label>ALEGE CE CAUȚI</label><h2>Categorii populare</h2></div></div>
+      <div class="categories">
+        <button class="category active" data-category="Toate">🛍️<b>Toate</b></button>
+        <button class="category" data-category="Caiete">📓<b>Caiete</b></button>
+        <button class="category" data-category="Instrumente de scris">🖊️<b>Instrumente de scris</b></button>
+        <button class="category" data-category="Ghiozdane">🎒<b>Ghiozdane</b></button>
+        <button class="category" data-category="Artă și hobby">🎨<b>Artă și hobby</b></button>
+      </div>
+    </section>
+    <section id="oferte" class="offer"><div><label>OFERTA SĂPTĂMÂNII</label><h2>Inspirație la preț mic.</h2><p>Descoperă produsele PAPERZONE și pregătește-te pentru următoarea idee.</p><a class="btn white" href="#produse">Vezi produsele →</a></div><div class="discount">-15%<small>LA PRODUSE<br>SELECTATE</small></div></section>
+    <section id="produse" class="section">
+      <div class="heading products-heading"><div><label>COLECȚIA PAPERZONE</label><h2>Produsele noastre</h2><p>Descoperă produsele disponibile în magazin.</p></div>
+      <select id="sortSelect" aria-label="Sortează produsele"><option value="default">Recomandate</option><option value="low">Preț crescător</option><option value="high">Preț descrescător</option><option value="name">Nume A-Z</option></select></div>
+      <div class="products" id="productGrid"></div><p class="empty" id="emptyState" hidden>Nu am găsit produse. Încearcă altă căutare.</p>
+    </section>
+    <section id="despre" class="about"><div class="spark">✦</div><div><label>DESPRE PAPERZONE</label><h2>Un loc pentru toate ideile tale.</h2><p>Am adunat produse practice și creative pentru școală, organizare și timp liber. Alege ce ți se potrivește și pune-ți ideile pe hârtie!</p></div></section>
+  </main>
+  <footer><a class="logo" href="#"><span class="logo-icon">P</span><span>PAPER<span class="blue">ZONE</span><small>PAPETĂRIE & RECHIZITE</small></span></a><p>© 2026 PAPERZONE · Magazin demonstrativ</p><a href="admin.html">Zona administrator</a></footer>
+  <div class="shade" id="shade"></div><aside class="drawer" id="drawer"><div class="drawer-head"><div><label>COȘUL TĂU</label><h2>Cumpărăturile mele</h2></div><button id="closeCart" class="x">×</button></div><div id="cartItems" class="cart-items"><p class="empty-cart">Coșul tău este gol 🛒<small>Adaugă primul produs!</small></p></div><div class="drawer-bottom"><div class="total"><span>Total</span><b id="cartTotal">0,00 lei</b></div><button id="checkout" class="btn checkout">Finalizează comanda →</button><small>Checkout demonstrativ. Nu se procesează plăți reale.</small></div></aside>
+  <div class="toast" id="toast"></div><script src="script.js"></script>
+</body></html>
